@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esqueceu Senha</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+        </style>
+    <link rel="stylesheet" href="../css/esqueceu_senha.css">
+</head>
+<body>
+    <div class="container">
+        <div class="logo-img"><a href="homepage.html">
+            <img src="../img/iconVerde.png" alt="logo" class="logo-img">
+          </a></div>
+        <div class="info">
+            <p>Digite endereço de e-mail. Você receberá um e-mail com instruções sobre como redefinir a sua senha.</p>
+        </div>
+
+        <form>
+            <div class="input-group">
+                <label for="username">E-mail</label>
+                <input type="email" id="emailRecover" name="email" required>
+            </div>
+
+            <button type="button" onclick="recoverPassword()"><b>Obter senha nova</b></button>
+        </form>
+        <div class="line"></div>
+    </div>
+
+    <script src="index.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.14.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.14.0/firebase-auth-compat.js"></script>
+    <script>
+        const firebaseConfig = {
+            apiKey: "AIzaSyAq1ZDptpCFPILKHNayFLMQ7aB1IInO9Ic",
+            authDomain: "adote-aqui-pw.firebaseapp.com",
+            projectId: "adote-aqui-pw",
+            storageBucket: "adote-aqui-pw.appspot.com",
+            messagingSenderId: "118560784216",
+            appId: "1:118560784216:web:4c6b71ece60b053637af2d"
+        };
+        firebase.initializeApp(firebaseConfig);
+    </script>
+</body>
+</html>
