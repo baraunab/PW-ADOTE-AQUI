@@ -1,0 +1,127 @@
+body {
+    font-family: 'Poppins';
+    background-color: #DDFFF1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+
+.logo-img img{
+    width: 55%;
+    height: 55%;
+}
+.logo-img{
+    margin-top: -30px;
+    text-align: center;
+}
+.login-container {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 400px;
+    text-align: justify;
+}
+
+.login-container h2 {
+    margin-left: 10px;
+    margin-bottom: 20px;
+    margin-top: -20%;
+    color:#51c595
+}
+
+.cadastro{
+    margin-top: -11%;
+    display: flex;
+    justify-content: right;
+    margin-right: 10px;
+}
+
+.cadastro a {
+    color: #000000;
+    text-decoration: none;
+}
+
+.cadastro a:hover {
+    text-decoration: underline;
+}
+
+.input-group {
+    margin-top: 5%;
+    margin-bottom: 15px;
+    text-align: left;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px;
+    box-sizing: border-box;
+    border-radius: 5px;
+
+}
+
+
+.links {
+    margin-top: 15px;
+    display: flex;
+    justify-content: right;
+    margin-right: 10px;
+}
+
+.links a {
+    color: #000000;
+    text-decoration: none;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+
+
+button {
+    width: 100%;
+    padding: 16px;
+    background-color: #51c595;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10%;
+    font-size: large;
+}
+
+button:hover {
+    background-color: #bfebd9;
+    color:#51c595
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+    .login-container {
+        padding: 15px;
+    }
+
+    .input-group input {
+        padding: 10px;
+    }
+
+    button {
+        padding: 12px;
+    }
+}
+
+
+.line{
+    width: 98%; height: 1px; background: #6ECBA4; margin: 8px; align-items: center; margin-top: 10%; margin-bottom: 10%;
+}
