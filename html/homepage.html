@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adote Aqui</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+        </style>
+    <link href="../css/homepage.css" rel="stylesheet" type="text/css">
+    
+
+</head>
+<body>
+
+    <script src="homepage.js"></script>
+
+    <header>
+    <div class="header-verde"></div>
+    <nav>
+        <div class="logo-img"><img src="../img/iconVerde.png" alt="logo" class="logo-img"></div>
+        <div class="logo">Adote Aqui</div>
+        <ul class="nav-list">
+            <li><a href="#">Sobre</a></li>
+            <li><a href="#">Quero Adotar</a></li>
+            <li><a href="#">Pesquisar</a></li>
+            <li><a href="#">Duvidas?</a> </li>
+        </ul>
+        <ul class ="botoes">
+            <li><button class="Entrar" onclick="window.location.href='login.html'">Entrar</button></li>
+            <li><button class="Cadastrar" onclick="window.location.href='cadastro.html'">Cadastrar</button></li>
+        </ul>
+        <div class="mobile-menu">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+    </header>
+   
+        <div id="slider-wrapper">
+            <div class="inner-wrapper">
+                <input checked type="radio" name="slide" class="control" id="Slide1" />
+                <label for="Slide1" id="s1"></label>
+                <input type="radio" name="slide" class="control" id="Slide2" />
+                <label for="Slide2" id="s2"></label>
+              
+                <div class="overflow-wrapper">
+                    <a class="slide"><img src="../img/img1.png" /></a>
+                    <a class="slide"><img src="../img/img2.png" /></a>
+                   
+                </div>
+            </div>
+        </div>
+      
+<main>
+    <div class="quero">
+        <button class="quero-adotar"><b>Quero Adotar</b></button>
+        <button class="quero-divulgar"><b>Quero Divulgar</b></button>
+    </div>
+    <h1 class="titulo">Adote aqui </h2>
+    <p class="info">Animais disponiveis para adoção</p>
+
+    <section class="animais-semelhantes">
+        <div class="animal">
+            <img src="https://fisioanimal.com/blog/wp-content/uploads/2019/06/shutterstock_474506101-752x470.jpg" alt="Animal 1">
+            <h3>Nome animal 1</h3>
+            <p>2 Meses</p>
+            <p>Médio</p>
+            
+           
+        </div>
+        <div class="animal">
+            <img src="https://fly.metroimg.com/upload/q_85,w_700/https://uploads.metroimg.com/wp-content/uploads/2016/02/06174026/filhote.jpg" alt="Animal 2">
+            <h3>Nome animal 2</h3>
+            <p>2 Meses</p>
+            <p>Pequeno</p>
+           
+        </div>
+        <div class="animal">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOCNVex1tgcZlDt6d2IP10tyklz7EC8x3E5A&s" alt="Animal 3">
+            <h3>Nome animal 3</h3>
+            <p>1 Ano</p>
+            <p>Médio</p>
+            
+        </div>
+        <div class="animal">
+            <img src="https://quero-ser-veterinario.s3.amazonaws.com/wp-content/uploads/queroserveterinario/destaque-gata-tricolor.webp" alt="Animal 4">
+            <h3>Nome animal 4</h3>
+            <p>2 Anos</p>
+            <p>Médio</p>
+           
+        </div>
+        <div class="animal">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYkLbw-tj2Vwz6Tnbw3F697M55rXK7w4CLMA&s" alt="Animal 5">
+            <h3>Nome animal 5</h3>
+            <p> 2 Meses</p>
+            <p>Pequeno</p>
+            
+        </div>
+        <div class="animal">
+            <img src="https://adotar.com.br/upload/2020-07/animais_imagem586505.jpg" alt="Animal 6">
+            <h3>Nome animal 6</h3>
+            <p>2 Meses</p>
+            <p>Grande</p>
+          
+        </div>
+        <div class="animal">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZoY4n5iXLBaUfc6fQRacOYG8M-lcG6Xeg9Q&s" alt="Animal 7">
+            <h3>Nome animal 7</h3>
+            <p>1 Ano</p>
+            <p>Pequeno</p>
+        
+        </div>
+        <div class="animal">
+            <img src="https://adotar.com.br/upload/2022-06/animais_imagem862223.jpg" alt="Animal 8">
+            <h3>Nome animal 8</h3>
+            <p>1 Mês</p>
+            <p>Pequeno</p>
+
+        </div>
+    </section>
+    </main>
+
+    <footer class="footer">
+
+    </footer>
+
+<script src="https://www.gstatic.com/firebasejs/10.13.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.2/firebase-auth-compat.js"></script>
+<script>
+      const firebaseConfig = {
+    apiKey: "AIzaSyAq1ZDptpCFPILKHNayFLMQ7aB1IInO9Ic",
+    authDomain: "adote-aqui-pw.firebaseapp.com",
+    projectId: "adote-aqui-pw",
+    storageBucket: "adote-aqui-pw.appspot.com",
+    messagingSenderId: "118560784216",
+    appId: "1:118560784216:web:4c6b71ece60b053637af2d"
+  };
+  firebase.initializeApp(firebaseConfig);
+
+  console.log('antes');
+  firebase.auth().signInWithEmailAndPassword("any@email.com", "123456").then(response => {
+    console.log('sucess', response)
+  }).catch(error => {
+    console.log('error', error)
+  });
+  console.log('depois')
+</script>
+</body>
+</html>
