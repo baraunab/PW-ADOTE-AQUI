@@ -35,10 +35,10 @@
                 <input type="email" id="email" name="email" required>
                 <p class="dica">Os adotantes interessados poderão te contactar por este e-mail.</p>
             </div>
-        
+        <!--
             <div class="input-group">
                 <label for="email">Confirmação de e-mail*</label>
-                <input type="email" id="email" name="email" required>
+                <input type="email" id="confirmaEmail" name="email" required>
             </div>
             
             <div class="input-group">
@@ -57,23 +57,25 @@
                 <input type="text" id="site" name="site" required>
                 <p class="dica">Se você faz parte de uma ONG, pode divulgar seu site</p>
             </div>
-
+            -->
 
             <div class="input-group">
                 <label for="password">Senha*</label>
                 <input type="password" id="password" name="password" required>
                 <p class="dica">Deve ter pelo menos 8 caracteres, incluindo letras e números.</p>
             </div>
+
+           <!-- 
             <div class="input-group">
                 <label for="password">Confirmação de Senha</label>
-                <input type="password" id="password" name="password" required>
+                <input type="password" id="confirmaPassword" name="password" required>
             </div>
 
             <div class="input-group">
                 <label>Sobre você</label>
                 <textarea name="sobre" id="sobre"></textarea>
-            </div>
-            <button type="submit"><b>Criar Conta </b></button>
+            </div>-->
+            <button id="registerButton" ><b>Criar Conta </b></button>
 
             <div class="termos">
                 <p>Ao criar uma conta, você concorda com<br> os <a href="/aaaa">Termos de Serviço</a> </p>
@@ -82,6 +84,21 @@
         </form>
         <div class="line"></div>
     </div>
+
+    <script src="cadastro.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.14.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.14.0/firebase-auth-compat.js"></script>
+    <script>
+        const firebaseConfig = {
+            apiKey: "AIzaSyAq1ZDptpCFPILKHNayFLMQ7aB1IInO9Ic",
+            authDomain: "adote-aqui-pw.firebaseapp.com",
+            projectId: "adote-aqui-pw",
+            storageBucket: "adote-aqui-pw.appspot.com",
+            messagingSenderId: "118560784216",
+            appId: "1:118560784216:web:4c6b71ece60b053637af2d"
+        };
+        firebase.initializeApp(firebaseConfig);
+    </script>
 
 </body>
 </html>
