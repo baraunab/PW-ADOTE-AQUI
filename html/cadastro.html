@@ -18,7 +18,7 @@
         <div class="cadastro">
         <a href="login.html">ou Acessar</a>
     </div>
-        <form id="cadastro">
+        <form method="post" action="">
 
             <div class="input-group">
                 <label for="name">Seu nome*</label>
@@ -35,14 +35,13 @@
                 <input type="email" id="email" name="email" required>
                 <p class="dica">Os adotantes interessados poderão te contactar por este e-mail.</p>
             </div>
-        <!--
             <div class="input-group">
                 <label for="email">Confirmação de e-mail*</label>
                 <input type="email" id="confirmaEmail" name="email" required>
             </div>
             
             <div class="input-group">
-                <label for="tel">Whatssap*</label>
+                <label for="tel">WhatsApp*</label>
                 <input type="tel" id="telefone" name="whatssap" required>
             </div>
 
@@ -57,15 +56,13 @@
                 <input type="text" id="site" name="site" required>
                 <p class="dica">Se você faz parte de uma ONG, pode divulgar seu site</p>
             </div>
-            -->
 
             <div class="input-group">
                 <label for="password">Senha*</label>
-                <input type="password" id="password" name="password" required>
+                <input type="password" id="senha" name="password" required>
                 <p class="dica">Deve ter pelo menos 8 caracteres, incluindo letras e números.</p>
             </div>
 
-           <!-- 
             <div class="input-group">
                 <label for="password">Confirmação de Senha</label>
                 <input type="password" id="confirmaPassword" name="password" required>
@@ -73,8 +70,8 @@
 
             <div class="input-group">
                 <label>Sobre você</label>
-                <textarea name="sobre" id="sobre"></textarea>
-            </div>-->
+                <textarea name="sobre" id="descricao"></textarea>
+            </div>
             <button id="registerButton" ><b>Criar Conta </b></button>
 
             <div class="termos">
@@ -85,7 +82,7 @@
         <div class="line"></div>
     </div>
 
-    <script src="cadastro.js"></script>
+    <script type="module" src="cadastro.js"></script>
     <script src="https://www.gstatic.com/firebasejs/10.14.0/firebase-app-compat.js"></script>
     <script src="https://www.gstatic.com/firebasejs/10.14.0/firebase-auth-compat.js"></script>
     <script>

@@ -1,4 +1,3 @@
-
 function login() {
     firebase.auth().signInWithEmailAndPassword(
         form.email().value, form.password().value
@@ -23,3 +22,11 @@ function recoverPassword() {
         alert('Email inválido!!');
     });
 }
+
+  
+const form = {
+    email: () => document.getElementById("email"),
+    emailRecover: () => document.getElementById("emailRecover"),
+    loginButton: () => document.getElementById("login-button"),
+    password: () => document.getElementById("password")
+} 
