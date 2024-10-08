@@ -1,8 +1,23 @@
-import {getAuth, createUserWithEmailAndPassword} from "https://www.gstatic.com/firebasejs/10.14.0/firebase-auth-compat.js";
-import {getFirestore, setDoc, doc} from "https://www.gstatic.com/firebasejs/10.14.0/firebase-firestore.js";
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.13.2/firebase-app.js";  
+import { getAuth, createUserWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/10.13.2/firebase-auth.js";  
+import { getFirestore, setDoc, doc } from "https://www.gstatic.com/firebasejs/10.13.2/firebase-firestore.js";
+
+ 
+ const firebaseConfig = {
+    apiKey: "AIzaSyAq1ZDptpCFPILKHNayFLMQ7aB1IInO9Ic",
+    authDomain: "adote-aqui-pw.firebaseapp.com",
+    projectId: "adote-aqui-pw",
+    storageBucket: "adote-aqui-pw.appspot.com",
+    messagingSenderId: "118560784216",
+    appId: "1:118560784216:web:4c6b71ece60b053637af2d"
+  };
+
+ // Initialize Firebase
+ const app = initializeApp(firebaseConfig);
 
 const signUp=document.getElementById('registerButton');
 signUp.addEventListener('click', (event) => {
+    event.preventDefault();
     const nome = document.getElementById("name").value;
     const apelido = document.getElementById("username").value;
     const telefone= document.getElementById("telefone").value;
@@ -11,8 +26,6 @@ signUp.addEventListener('click', (event) => {
     const email= document.getElementById("email").value;
     const senha= document.getElementById("senha").value;
     
-    
-    event.preventDefault();
     const auth=getAuth();
     const db=getFirestore();
     
@@ -25,14 +38,14 @@ signUp.addEventListener('click', (event) => {
             apelido: apelido,
             telefone: telefone,
             site: site,
-            descricao: descricao
+            descricao: descricao,
         };
     
         alert('Conta criada com sucesso!!');
         const docRef = doc(db, "users", user.uid);
         setDoc(docRef, userData)
         .then(()=>{
-            window.location.href='usuario.html';
+            window.location.href='questionario.html';
         })
         .catch((error)=>{
             console.error("erro no registro", error);
