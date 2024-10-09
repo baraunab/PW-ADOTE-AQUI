@@ -40,6 +40,8 @@ signUp.addEventListener('click', (event) => {
             site: site,
             descricao: descricao,
         };
+
+        localStorage.setItem('userApelido', apelido);
     
         alert('Conta criada com sucesso!!');
         const docRef = doc(db, "users", user.uid);
