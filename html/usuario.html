@@ -24,8 +24,10 @@
             <li><a href="#">Duvidas?</a> </li>
         </ul>
         <ul class ="mensagem">
-            <li><p>OLÁ, USUÁRIO!!!!</p></li>
+            <li> <p id="userApelido"></p></li>
         </ul>
+
+        <a href="homepage.html">Logout</a>
         <div class="mobile-menu">
             <div class="line1"></div>
             <div class="line2"></div>
@@ -121,6 +123,11 @@
     <footer class="footer">
 
     </footer>
+
+    <script>
+        const apelido = localStorage.getItem('userApelido');
+        document.getElementById('userApelido').textContent = `Olá, ${apelido}!!`;
+    </script>
 
 </body>
 </html>
