@@ -96,6 +96,17 @@ nav{
     }
   }
   
+
+  .mensagem li{
+   list-style: none;
+  }
+
+  .mensagem p{
+    color: #464646;
+    font-size: 20px;
+    font-weight:bold ;
+  }
+
   .nav-list.active {
     transform: translateX(0);
   }
