@@ -1,0 +1,357 @@
+*{ margin:0; padding: 0; font-family: 'Poppins', sans-serif; box-sizing: border-box; }
+body{ background-color: #F3FFFA; }
+.header-verde{background-color:#6ECBA4;height: 60px; width: 100%;}
+
+.nav-list  li a{
+ color:#464646;
+ text-decoration: none;
+ transition: 0.3s;
+}
+.nav-list  li a:hover{
+    text-decoration: underline;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+}
+.nav-list li{
+    letter-spacing: 2px;
+    margin-left: 28px; 
+}
+
+.mensagem li{
+  list-style: none;
+ }
+
+ .mensagem p{
+   color: #464646;
+   font-size: 16px;
+   font-weight:bold ;
+ }
+
+.logo{
+    color: #6ECBA4;
+     font-size: 28px; 
+    font-weight: bold;
+    margin-left: -35%;
+}
+.logo-img{ width: 35%; margin-top: 15px;}
+
+.botoes { display: flex; list-style-type:none;}
+.botoes li{padding: 10px;}
+.Entrar{
+    padding: 5px 5px 5px 5px;
+    background-color:#fff;
+    color: #464646;
+    font-weight: 500;
+    font-size: 18px;
+    padding: 5px 5px 5px 5px;
+    border-radius: 16%;
+    border-color: transparent;
+}
+.Entrar:hover{background-color: #e7e7e7;}
+.Cadastrar{
+    padding: 5px 5px 5px 5px;
+    background-color: #6ECBA4;
+    color: #fff;
+    font-weight: 500;
+    font-size: 18px;
+    border-radius: 10%;
+    border-color: transparent;
+    transition-duration: 0.4s;
+    cursor: pointer;
+}
+
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: #fff;
+    height: 9vh;
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.3);
+}
+
+.mobile-menu div { width: 32px; height: 2px; background: #6ECBA4; margin: 8px;}
+.mobile-menu{
+    cursor:pointer;
+    display: none;
+}
+
+/*Menu lateral não tá aparecendo ent ai alguem arruma por favor*/
+
+@media (max-width: 999px) {
+    body {
+      overflow-x: hidden;
+    }
+    .nav-list {
+      position: absolute;
+      top: 8vh;
+      right: 0;
+      width: 50vw;
+      height: 92vh;
+      background: #F3FFFA;;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-around;
+      transform: translateX(100%);
+      transition: transform 0.3s ease-in;
+    }
+    .nav-list li {
+      margin-left: 0;
+      opacity: 0;
+    }
+    .mobile-menu {
+      display: block;
+    }
+  }
+  
+  .nav-list.active {
+    transform: translateX(0);
+  }
+  
+  @keyframes navLinkFade {
+    from {
+      opacity: 0;
+      transform: translateX(50px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+  
+  .mobile-menu.active .line1 {
+    transform: rotate(-45deg) translate(-8px, 8px);
+  }
+  
+  .mobile-menu.active .line2 {
+    opacity: 0;
+  }
+  
+  .mobile-menu.active .line3 {
+    transform: rotate(45deg) translate(-5px, -7px);
+  }
+ 
+.quero{
+   display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 35%;
+    margin-left: -04%;
+}
+
+.paginas{
+    margin-top: 3rem;
+    display: grid;
+    margin-left: 3rem;
+    font-size: 20px; 
+    color: #4D4D4D;
+}
+
+.paginas a{
+    text-decoration: none;
+    transition: 0.3s;
+    color: #4D4D4D;
+}
+
+.paginas a:hover{
+    text-decoration: underline;
+}
+
+.titulo{
+  margin-top: 12px;
+  display: grid;
+  margin-left: 3rem;
+  color: #6ECBA4;
+  font-size: 35px; 
+ font-weight: bold;
+}
+
+
+.formulario{
+    width: 93%;
+    height: 70rem;
+    margin-left: 3rem;
+    margin-top: 1rem;
+    background: #ffffff;
+    box-sizing: border-box;
+    border-radius: 10px; 
+    box-shadow:0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+
+.nome {
+  margin-top: 3rem;
+  margin-left: 4%;
+}
+
+.nomeAnimal {
+  padding: 10px;
+  margin-top: 8px;
+  margin-left: 3rem;
+  max-width: 92%;
+  border-radius: 8px;
+  border-color: #9b9b9b;
+}
+
+::placeholder{
+  color: rgb(29, 29, 29);
+  font-size: 14px;
+}
+
+.nomeAnimal:hover{
+border-color: rgb(17, 17, 17);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-row {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+  margin-top: 1%;
+  margin-left: 3rem;
+  width: 34.2rem;
+}
+
+label{
+  margin-left: 3rem;
+  margin-top: 5%;
+}
+
+.label{
+  margin-left: 8%;
+}
+
+textarea{
+  max-width: 92%;
+  margin-left: 3rem;
+  margin-top: 1%;
+  height: 10rem;
+  border-radius: 8px;
+}
+
+.descricao{
+  margin-top: 1%;
+}
+
+
+.checkbox-group {
+  margin-top: 6px;
+  gap: 50px;
+  padding: 04px;
+  text-align:start;
+}
+
+.flags{
+  width: calc(33.33% - 20px);
+  gap: 50px;
+}
+
+.file-upload {
+ 
+  align-items: center;
+  margin-top: -4%;
+  border-color: #9b9b9b;
+}
+
+.custom-file-upload {
+  border: 1px solid #ccc;
+  display: inline-block;
+  padding: 6px 12px;
+  cursor: pointer;
+  background-color: #f8f8f8;
+
+}
+
+input[type="file"] {
+  display: none;
+}
+
+#file-chosen {
+  margin-left: 10px;
+}
+
+.cadAnimal{
+  width: 30%;
+    padding: 16px;
+    background-color: #51c595;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 02%;
+    font-size: large;
+    margin-left: 5rem;
+}
+
+
+/* Responsividade do container/div do formulario*/
+@media (max-width: 600px) {
+  .formulario {
+      padding: 15px;
+      width: 85%;
+      height: 80%;
+    }
+  }
+
+@media (max-width: 600px) {
+  form {
+      width: 100%;
+  }
+
+  label{
+    margin-left: 1rem;
+    margin-top: 2rem;
+  }
+
+  .label{
+    margin-left: 1rem;
+  }
+  .nomeAnimal{
+    margin-left: 1rem;
+  }
+
+  select{
+    max-width: 10rem;
+    margin-left: 1rem;
+  }
+
+  textarea{
+    max-width: 90%;
+    margin-left: 1rem;
+  }
+
+  .flags{
+    width: 100%;
+  }
+
+  .cadAnimal {
+    padding: 12px;
+    width: 70%;
+    margin-left: 17%;
+}
+
+}
+.footer{
+  margin-top: 2rem;
+  padding-top: 3rem !important;
+  padding-bottom: 3rem !important;
+  background: #6ECBA4;
+}
