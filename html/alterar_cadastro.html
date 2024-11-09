@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adote Aqui</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+        </style>
+    <link href="../css/cadastro_pet.css" rel="stylesheet" type="text/css">
+    
+
+</head>
+<body>
+<!--Olá!! aqui é a header/parte de cima e o menu-->
+    <header>
+    <div class="header-verde"></div>
+    <nav>
+        <div class="logo-img"><img src="../img/iconVerde.png" alt="logo" class="logo-img"></div>
+        <div class="logo">Adote Aqui</div>
+        <ul class="nav-list">
+            <li><a href="#">Sobre</a></li>
+            <li><a href="#">Quero Adotar</a></li>
+            <li><a href="#">Pesquisar</a></li>
+            <li><a href="#">Duvidas?</a> </li>
+        </ul>
+        <ul class ="mensagem">
+            <li><p>OLÁ, USUÁRIO!!!!</p></li>
+        </ul>
+        <div class="mobile-menu">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+    </header> <!--Aqui termina a header-->
+    
+    <!--Main, parte principal da página-->
+    <main>
+    <p class="paginas"><a href="#">Home/Editar Cadastro Pet</a></p>    
+    <h3 class="titulo">Editar Cadastro do Pet</h3>
+
+    <!--Formulario aaa divisoria desse formulario-->
+    <div class="formulario">
+        <form>
+            <label for="nome" class="nome"> Alterar nome do animal*</label>
+            <input class="nomeAnimal"  type="text" placeholder="Insira nome do pet" id="nome" name="nome" required>
+
+           <div class="form-row">
+                    <div class="form-group">
+                        <label for="especie">Alterar espécie*</label>
+                        <select id="especie" name="especie" required>
+                            <option value="">Selecione</option>
+                            
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="sexo" class="label">Alterar Sexo*</label>
+                        <select id="sexo" name="sexo" required>
+                            <option value="">Selecione</option>
+                          
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="idade" class="margem">Alterar Idade*</label>
+                        <select id="idade" name="idade" required>
+                            <option value="">Selecione</option>
+                   
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="porte" class="label"> Alterar Porte*</label>
+                        <select id="porte" name="porte" required>
+                            <option value="">Selecione</option>
+                          
+                        </select>
+                    </div>
+                </div>
+            <br>
+            <label for="descricao" class="descricao">Alterar Descrição</label>
+            <textarea></textarea>   
+        </form>
+        <br>
+        <label class="identificacao"> Cuidados Veterinários</label>
+            <div class="checkbox-group">
+                <label class="flags"><input type="checkbox" name="castrado"> Castrado</label>
+                <label class="flags"><input type="checkbox" name="cuidados-especiais"> Requer cuidados especiais</label>
+                <label class="flags"><input type="checkbox" name="vacinado"> Vacinado</label>
+                <label class="flags"><input type="checkbox" name="vermifugado"> Vermifugado</label>
+            </div>
+
+            <br>
+            <label class="identificacao"> Vive bem em: </label>
+            <div class="checkbox-group">
+                <label class="flags"><input type="checkbox" name="apartamento"> Apartamento</label>
+                <label class="flags"><input type="checkbox" name="casa"> Casa com quintal/pátio</label>
+                <label class="flags"><input type="checkbox" name="dentro-de-casa"> Dentro de casa</label>
+            </div>
+            <br>
+
+            <label class="identificacao"> Sociável com:</label>
+            <div class="checkbox-group">
+            <label class="flags"><input type="checkbox" name="cachorros"> Cachorros</label>
+            <label class="flags"><input type="checkbox" name="crianças"> Crianças</label>
+            <label class="flags"><input type="checkbox" name="gatos"> Gatos</label>
+        </div>
+        <br>
+        <label class="identificacao"> Temperamento: </label>
+        <div class="checkbox-group">
+            <label class="flags"><input type="checkbox" name="arisco"> Arisco</label>
+            <label class="flags"><input type="checkbox" name="brincalhao"> Brincalhao</label>
+            <label class="flags"><input type="checkbox" name="agressivo"> Agressivo</label> 
+        </div>
+
+        <div class="checkbox-group">
+            <label class="flags"><input type="checkbox" name="amigavel"> Amigável</label>
+            <label class="flags"><input type="checkbox" name="calmo"> Calmo</label>
+            <label class="flags"><input type="checkbox" name="docil"> Dócil</label>
+    
+        </div>
+
+        <br>
+        <label for="file-upload">Alterar foto principal*</label>
+        
+            <div class="file-upload">
+                <label for="file-upload" class="custom-file-upload">
+                    Escolher arquivo
+                </label>
+                <input id="file-upload" type="file">
+                <span id="file-chosen">Nenhum arquivo escolhido</span>
+            </div>
+    </div>
+    </main>
+
+    
+    
+    <button class="cadAnimal" type="submit"><b>Atualizar Cadastro</b></button>
+    <button class="deletarCad" type="submit"><b>Deletar Cadastro</b></button>
+    
+    <footer class="footer">
+    </footer>
+
+</body>
+</html>
